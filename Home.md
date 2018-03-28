@@ -8,5 +8,5 @@ Welcome to the smedium wiki!
 + [Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Component Hierarchy](component-hierarchy-with-wireframes)
 + [Wireframes](wireframes)
