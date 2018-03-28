@@ -1,21 +1,21 @@
-Stories
+### Stories
 id, title, body, author_id, image_url
 
-Comments
+### Comments
 id, body, author_id, story_id
 
-Users
+### Users
 id, username, email, password_digest, session_token
 
-Follows
+### Follows
 id, follower_id, followee_id
 
-Likes
+### Likes
 id, user_id, story_id
 
-BONUS
-Categories
+### BONUS
+### Categories
 id, category, story_id
 
-Bookmarks
+### Bookmarks
 id, user_id, story_id
