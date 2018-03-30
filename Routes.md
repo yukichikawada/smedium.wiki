@@ -1,5 +1,10 @@
-### users
-POST, PATCH
+# Frontend Routes
+
+# API Endpoints
+
+```### users```
+* ```POST /api/users ``` - sign up
+* ```GET /api/users ``` - returns User on search
 
 ### session
 POST, DELETE
