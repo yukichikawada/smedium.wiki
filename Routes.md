@@ -2,7 +2,7 @@
 
 # API Endpoints
 
-```### users```
+###```users```
 * ```POST /api/users ``` - sign up
 * ```GET /api/users ``` - returns User on search
 
