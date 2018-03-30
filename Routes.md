@@ -1,5 +1,12 @@
 # Frontend Routes
-
+### users
+* ```/login```
+* ```/signup```
+* ```/home```
+* ```/users/:id```
+* ```/stories/new```
+* ```/stories/:id```
+* ```/stories/:id/edit```
 # API Endpoints
 
 ### users
@@ -18,13 +25,19 @@
 * ```DELETE /api/stories/:id``` - delete story
 
 ### comments
-GET, POST, DELETE
+* ```GET /api/stories/:id/comments``` - get comments of story
+* ```POST /api/stories/:id/comments``` - create comment on story
+* ```DELETE /api/stories/:id/comments/:id``` - delete comment on story
 
-### follows
-GET, POST, DELETE
+### followers
+* ```GET /api/following/:followererId``` - get follows of userId
+* ```POST /api/following/:userId``` - add ```currentUser.id``` to ```:userId``` list of followers
+* ```DELETE /api/following/:userId``` - delete ```currentUser.id``` to ```:userId``` list of followers
 
 ### likes
-GET, POST, DELETE
+* ```GET /api/likes/:userId``` - get all likes made by user
+* ```POST /api/likes```
+* ```DELETE /api/likes```
 
 ### BONUS
 ### categories
