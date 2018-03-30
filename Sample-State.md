@@ -20,7 +20,7 @@ likes:
     comments: {
       1: {
         id: 1,
-        body: "Crazy class
+        body: "Crazy classic"
         authorId: 1,
         storyId: 1
       }
