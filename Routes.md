@@ -7,8 +7,8 @@
 * ```/stories/new```
 * ```/stories/:id```- story page
 * ```/stories/:id/edit```
-* ```/followers``` - list of followers
-* ```/following``` - list of follows
+* ```/followers``` - list of followers for user
+* ```/following``` - list of follows for user
 # API Endpoints
 
 ### users
