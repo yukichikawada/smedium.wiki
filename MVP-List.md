@@ -1,7 +1,7 @@
-### Stories
-### Commenting on stories
-### Follows and feed
-### Likes
+Stories
+Commenting on stories
+Follows and feed
+Likes
 ### Bonus
-### Categories
-### Bookmarks
+Categories
+Bookmarks
