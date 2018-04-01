@@ -74,7 +74,7 @@
 * Button - login, signup, follow, like
 * SessionContainer
 * LoginModal (signup)
-* Cards - left/right, large, medium, small
+* StoryCards - left/right, large, medium, small
 * StreamsContainer - mainIndex, featuredIndex, popularIdex
 * AuthorPreview - large, medium, small
 * BONUS: RelatedStoriesContainer
