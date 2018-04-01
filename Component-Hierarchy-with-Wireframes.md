@@ -1,3 +1,4 @@
+*Complete component list bottom of page*
 ## Functional Component Hierarchy
 ---
 * ```Root```
@@ -10,7 +11,7 @@
 ---
 * ```Navbar```
   * Components:
-    * ```SessionButtonsContainer``` + ```SessionButtons```
+    * ```SessionContainer``` + ```SessionButtons```
     * ```LoginModal```
 
 ### Home
