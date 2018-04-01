@@ -85,3 +85,4 @@
 * CommentItem
 * StoryFormContainer
 * StoryForm
+* SignupAboutAd (on home page)
