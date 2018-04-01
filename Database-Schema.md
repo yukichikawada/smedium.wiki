@@ -63,7 +63,7 @@ belongs_to :follower, :followee
 belongs_to :user, :story
 ````
 
-### BONUS
+# BONUS
 ### Categories
 id, category, story_id
 
