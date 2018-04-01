@@ -46,6 +46,15 @@
   * State: ```user```
   * Component:
     * ```StoryForm```
+### User
+---
+* ```UserContainer```
+  * Route: ```/#/:username```
+  * State: ```user```
+  * Components:
+    * ```ProfileCard```
+    * ```ActivityContainer```
+      * ```ActivityTabs``` - profile, recent, likes, comments
 ## BONUS
 ### Categories
 ---
