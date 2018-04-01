@@ -6,28 +6,37 @@ likes:
 ````javascript
 {
   entities: {
-    stories: {
+    stories: [
       1: {
         id: 1,
         title: "Miller's Tale",
-        body: "An insult",
+        body: "Timeless classic",
         authorId: 1,
+        authorName: "Geoffrey Chaucer",
         imageUrl: "",
-        comments: [1, 2, 3],
-        likes: [4, 5, 66]
+        publishDate: 2018/03/31,
+        readTime: 14 minutes,
+        ~~comments: [1, 2, 3],~~
+        ~~likes: [4, 5, 66]~~
       }
-    },
+    ],
     comments: {
       1: {
         id: 1,
-        body: "Crazy classic"
+        body: "Crazy funny"
         authorId: 1,
         storyId: 1
       }
     },
-    users: {
-      1: {
-
+    user: {
+      2: {
+        id: 2,
+        username: "Yves Smith",
+        imageUrl: "",
+        following: n,
+        followers: m,
+        stories: [64, 75, 90],
+        likes: [60, 61, 94, 97]
       }
     },
     follows: {
