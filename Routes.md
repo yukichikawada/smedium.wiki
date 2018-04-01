@@ -1,5 +1,4 @@
 # Frontend Routes
-### users
 * ```/home```
 * ```/:username``` - profile page
 * ```/new-story```
