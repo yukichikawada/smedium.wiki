@@ -3,7 +3,7 @@
 * ```Root```
   * ```App```
     * ```Navbar```
-    * ```Home```
+    * ```Main```
     * ```Footer```
 
 ### Navbar
