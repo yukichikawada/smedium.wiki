@@ -2,11 +2,13 @@
 ### users
 * ```/login```
 * ```/signup```
-* ```/home```
-* ```/users/:id```
+* ```/home``` - logged in users see feed of followers
+* ```/users/:id``` - profile page
 * ```/stories/new```
-* ```/stories/:id```
+* ```/stories/:id```- story page
 * ```/stories/:id/edit```
+* ```/followers``` - list of followers
+* ```/following``` - list of follows
 # API Endpoints
 
 ### users
@@ -36,8 +38,8 @@
 
 ### likes
 * ```GET /api/likes/:userId``` - get all likes made by user
-* ```POST /api/likes```
-* ```DELETE /api/likes```
+* ```POST /api/likes``` - create like
+* ```DELETE /api/likes``` - delete like
 
 ### BONUS
 ### categories
