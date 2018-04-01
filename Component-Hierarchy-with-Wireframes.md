@@ -14,7 +14,7 @@
     * ```LoginModal```
 
 ### Home
-```
+---
 * ```HomeContainer```
   * Route: ```/#/home```
   * State: ```stories```
