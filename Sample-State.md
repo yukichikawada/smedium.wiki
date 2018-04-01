@@ -43,7 +43,7 @@ likes:
         username: "Yves Smith",
         imageUrl: "",
         following: n,
-        followers: m,
+        followers: c,
         stories: [64, 75, 90],
         likes: [60, 61, 94, 97]
       }
