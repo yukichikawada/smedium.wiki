@@ -37,7 +37,8 @@
     * ```LikeContainer``` + ```LikeButton```
     * repeat ```AuthorPreview```
     * ```RelatedContainer``` + ```StoryCard```
-    * ```CommentForm```
+    * ```CommentsContainer```
+      * ```CommentForm``` + ```CommentItem```
 ### New Story
 ---
 ### BONUS
