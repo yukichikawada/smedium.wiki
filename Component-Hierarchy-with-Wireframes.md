@@ -3,7 +3,7 @@
 * ```Root```
   * ```App```
     * ```Navbar```
-    * ```Main```
+    * ```Main``` - home, story, new-story, user, BONUS: category
     * ```Footer```
 
 ### Navbar
