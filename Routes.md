@@ -3,7 +3,7 @@
 * ```/home```
 * ```/:username``` - profile page
 * ```/new-story```
-* ```/username/:storySlug```- story page
+* ```/username/:storySlug``` - story page
 * ```/username/:storySlug/edit```
 * ```/:username/followers``` - list of followers for user
 * ```/:username/following``` - list of follows for user
