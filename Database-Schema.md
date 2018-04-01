@@ -53,7 +53,6 @@ belongs_to :follower, :followee
 
 
 ### Likes
-id, user_id, story_id
 
 | Likes        | Data Type           | Details  |
 | --------- |:-------------:| -----:|
