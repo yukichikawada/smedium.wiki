@@ -75,7 +75,7 @@
 * SessionContainer
 * LoginModal (signup)
 * Cards - left/right, large, medium, small
-* StreamContainer - mainIndex, featuredIndex, popularIdex
+* StreamsContainer - mainIndex, featuredIndex, popularIdex
 * AuthorPreview - large, medium, small
 * BONUS: RelatedStoriesContainer
 * CommentsContainer
