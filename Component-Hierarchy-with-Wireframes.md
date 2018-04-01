@@ -66,7 +66,7 @@
     * ```CategoryFollow```
     * ```StoryCardContainer```
       * ```StoryCardItems``` left/right orientation + small/medium sized cards
-#### Component List
+# Component List
 * Root
 * App
 * Navbar
