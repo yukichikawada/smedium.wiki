@@ -45,7 +45,7 @@
   * Route: ```/#/new-story```
   * State: ```user```
   * Component:
-    * ``StoryForm```
+    * ```StoryForm```
 ## BONUS
 ### Categories
 ---
@@ -55,4 +55,4 @@
   * Components:
     * ```CategoryFollow```
     * ```StoryCardContainer```
-      * ```StoryCardItems``` l/r orientation + small/medium sized cards
+      * ```StoryCardItems``` left/right orientation + small/medium sized cards
