@@ -9,7 +9,8 @@
 | author_id | integer | not null, foreign key (references users), indexed    |
 | image_url | string  |                                                      |
 ````ruby
-belongs_to :author, has_many :likes, :comments
+belongs_to :author
+has_many :likes, :comments, dependent: :destroy
 ````
 ### Comments
 
@@ -35,7 +36,7 @@ belongs_to :author, :story
 | password_digest | string  | not null                  |
 | session_token   | string  | not null                  |
 ````ruby
-has_many :stories, :comments, :follows, :likes
+has_many :stories, :comments, :follows, :likes, dependent: :destroy
 ````
 
 ### Follows
@@ -69,3 +70,6 @@ id, category, story_id
 
 ### Bookmarks
 id, user_id, story_id
+
+### Comments
+id, upvote_count
