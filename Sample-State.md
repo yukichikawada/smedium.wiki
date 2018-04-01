@@ -16,8 +16,8 @@ likes:
         imageUrl: "",
         publishDate: 2018/03/31,
         readTime: 14 minutes,
-        ~~comments: [1, 2, 3],~~
-        ~~likes: [4, 5, 66]~~
+        /*comments: [1, 2, 3],*/
+        /*likes: [4, 5, 66]*/
       }
     ],
     comments: {
