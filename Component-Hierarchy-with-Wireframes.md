@@ -76,7 +76,8 @@
 * SessionContainer
 * LoginModal (signup)
 * LoginForm
-* StoryCards - left/right, large, medium, small
+* StoryCardsContainer
+* StoryCardItem - left/right, large, medium, small
 * StreamsContainer - mainIndex, featuredIndex, popularIdex
 * AuthorPreview - large, medium, small
 * BONUS: RelatedStoriesContainer
