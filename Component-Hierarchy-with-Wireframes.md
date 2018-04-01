@@ -28,7 +28,7 @@
 ### Story
 ---
 * ```StoryContainer```
-  * Route: ```/#/:username/:storySlug
+  * Route: ```/#/:username/:storySlug```
   * State: ```story```
   * Components:
     * ```AuthorPreview```
