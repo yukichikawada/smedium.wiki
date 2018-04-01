@@ -14,7 +14,7 @@
     * ```LoginModal```
 
 ### Home
----
+```
 * ```HomeContainer```
   * Route: ```/#/home```
   * State: ```stories```
@@ -27,6 +27,17 @@
 
 ### Story
 ---
+* ```StoryContainer```
+  * Route: ```/#/:username/:storySlug
+  * State: ```story```
+  * Components:
+    * ```AuthorPreview```
+    * ```StoryBody```
+    * BONUS ```CategoryTags```
+    * ```LikeContainer``` + ```LikeButton```
+    * repeat ```AuthorPreview```
+    * ```RelatedContainer``` + ```StoryCard```
+    * ```CommentForm```
 ### New Story
 ---
 ### BONUS
