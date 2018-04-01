@@ -65,3 +65,21 @@
     * ```CategoryFollow```
     * ```StoryCardContainer```
       * ```StoryCardItems``` left/right orientation + small/medium sized cards
+#### Component List
+* Root
+* App
+* Navbar
+* Main
+* Footer
+* Button - login, signup, follow, like
+* SessionContainer
+* LoginModal (signup)
+* Cards - left/right, large, medium, small
+* StreamContainer - mainIndex, featuredIndex, popularIdex
+* AuthorPreview - large, medium, small
+* BONUS: RelatedStoriesContainer
+* CommentsContainer
+* CommentForm
+* CommentItem
+* StoryFormContainer
+* StoryForm
