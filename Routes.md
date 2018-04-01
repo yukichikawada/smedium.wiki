@@ -14,8 +14,8 @@
 * ```GET /api/users``` - returns User on search
 
 ### session
-* ```POST /api/login``` - login
-* ```DELETE /api/logout``` - logout
+* ```POST /api/session``` - login
+* ```DELETE /api/session``` - logout
 
 ### stories
 * ```GET /api/stories``` - get stories (filtered by ```data```/```params```)
