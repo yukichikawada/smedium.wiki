@@ -1,14 +1,13 @@
 # Frontend Routes
 ### users
-* ```/login```
-* ```/signup```
-* ```/home``` - logged in user see's feed from following
-* ```/users/:id``` - profile page
-* ```/stories/new```
-* ```/stories/:id```- story page
-* ```/stories/:id/edit```
-* ```/followers``` - list of followers for user
-* ```/following``` - list of follows for user
+* ```/home```
+* ```/:username``` - profile page
+* ```/new-story```
+* ```/username/:storySlug```- story page
+* ```/username/:storySlug/edit```
+* ```/:username/followers``` - list of followers for user
+* ```/:username/following``` - list of follows for user
+* BONUS ```/topic/:category``` - sorted stories
 # API Endpoints
 
 ### users
