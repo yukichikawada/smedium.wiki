@@ -2,7 +2,7 @@
 ### users
 * ```/login```
 * ```/signup```
-* ```/home``` - logged in users see feed of followers
+* ```/home``` - logged in user see's feed from following
 * ```/users/:id``` - profile page
 * ```/stories/new```
 * ```/stories/:id```- story page
