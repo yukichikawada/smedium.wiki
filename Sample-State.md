@@ -20,13 +20,22 @@ likes:
         /*likes: [4, 5, 66]*/
       }
     ],
-    comments: {
-      1: {
-        id: 1,
-        body: "Crazy funny"
-        authorId: 1,
-        storyId: 1
-      }
+    story: {
+      id: 12,
+      title: "NB",
+      body: "Touching, raw, heartwarming.",
+      authorId: 2,
+      authorName: "CS",
+      authorImage: "",
+      storyImage: "",
+      comments: [
+        2: {
+          id: 2,
+          body: "Crazy funny"
+          authorId: 17,
+          storyId: 12
+        }
+      ]
     },
     user: {
       2: {
@@ -37,16 +46,6 @@ likes:
         followers: m,
         stories: [64, 75, 90],
         likes: [60, 61, 94, 97]
-      }
-    },
-    follows: {
-      1: {
-
-      }
-    },
-    likes: {
-      1: {
-
       }
     }
   },
