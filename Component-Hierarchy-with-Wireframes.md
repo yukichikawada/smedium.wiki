@@ -41,5 +41,18 @@
       * ```CommentForm``` + ```CommentItem```
 ### New Story
 ---
-### BONUS
-### Categories/Bookmarks Search
+* ```StoryFormContainer```
+  * Route: ```/#/new-story```
+  * State: ```user```
+  * Component:
+    * ``StoryForm```
+## BONUS
+### Categories
+---
+* ```CategoryContainer```
+  * Route: ```/#/category/:name```
+  * State: ```category```
+  * Components:
+    * ```CategoryFollow```
+    * ```StoryCardContainer```
+      * ```StoryCardItems``` l/r orientation + small/medium sized cards
