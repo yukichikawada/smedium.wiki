@@ -1,12 +1,7 @@
-session: currentUser
-stories: feed
-comments:
-follows:
-likes:
 ````javascript
 {
   entities: {
-    stories: [
+    feed: {
       1: {
         id: 1,
         title: "Miller's Tale",
@@ -16,10 +11,12 @@ likes:
         imageUrl: "",
         publishDate: 2018/03/31,
         readTime: 14 minutes,
+        likesCount: 1476,
+        liked: true
         /*comments: [1, 2, 3],*/
         /*likes: [4, 5, 66]*/
       }
-    ],
+    },
     story: {
       id: 12,
       title: "NB",
@@ -28,24 +25,29 @@ likes:
       authorName: "CS",
       authorImage: "",
       storyImage: "",
-      comments: [
-        2: {
-          id: 2,
-          body: "Crazy funny"
-          authorId: 17,
-          storyId: 12
-        }
-      ]
+      comments: [2],
+      likesCount: 2016,
+      liked: true
     },
     user: {
       2: {
         id: 2,
         username: "Yves Smith",
         imageUrl: "",
-        following: n,
-        followers: c,
+        following: [110, 097, 107, 101, 100],
+        followers: [099, 097, 112, 105, 116, 108, 105, 115, 109],
         stories: [64, 75, 90],
-        likes: [60, 61, 94, 97]
+        storyLikes: [60, 61, 94, 97],
+        commentLikes: [23, 25, 22, 27]
+      }
+    },
+    comments: {
+      17: {
+        id: 17,
+        authorId: 38,
+        storyId:  369,
+        body: "I'll be in the kitchen baking pies",
+        likesCount: 1738
       }
     }
   },
@@ -59,11 +61,16 @@ likes:
   session: {
     id: 51,
     username: 'Jonathan Franzen',
-    img_url: 'http://pics.com.biz'
+    imgUrl: 'http://pics.com.biz',
+    followers: [],
+    following: [],
+    storyLikes: [],
+    commentLikes: []
   },
 }
 ````
 
 ### BONUS
-categories:
-bookmarks:
+categories
+
+bookmarks
