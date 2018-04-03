@@ -1,3 +1,6 @@
+# Smedium - a Medium clone!
+Smedium is a blogging site where visitors can create or read stories written from fresh and unique perspectives on topics that matter.
+---
 ### 1. User Auth
 ### 2. Stories
 CRUD
@@ -14,4 +17,5 @@ CRD
 # Bonus
 
 Categories
+
 Bookmarks
