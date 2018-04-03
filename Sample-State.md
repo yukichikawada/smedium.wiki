@@ -5,7 +5,6 @@
       1: {
         id: 1,
         title: "Miller's Tale",
-        body: "Timeless classic",
         authorId: 1,
         authorName: "Geoffrey Chaucer",
         imageUrl: "",
