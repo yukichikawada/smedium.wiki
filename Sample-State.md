@@ -20,7 +20,7 @@
       body: "Touching, raw, heartwarming.",
       authorId: 2,
       authorName: "CS",
-      authorImage: "",
+      authorImage: "https://i.pinimg.com/originals/e1/86/5c/e1865c3bc6a5e27ae137ad574ed79d68.jpg",
       storyImage: "",
       comments: [2],
       likesCount: 2016,
