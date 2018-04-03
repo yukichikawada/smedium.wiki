@@ -56,6 +56,10 @@
     * ```ProfileCard```
     * ```ActivityContainer```
       * ```ActivityTabs``` - profile, recent, likes, comments
+
+![](https://drive.google.com/open?id=0B7s9nQ3IxumlbkJSemM2eFNST1hUYVUyMUt2T25Jd1QxOHAw)
+![](https://drive.google.com/open?id=0B7s9nQ3IxumlUFlfczlwY2t6dTg3WDAzUVBBT0ZmeThCWDg4)
+![](https://drive.google.com/open?id=0B7s9nQ3IxumlbHBGamF2WDNvWElvTG9kaVB5cFpBdzRaSzVN)
 ## BONUS
 ### Categories
 ---
