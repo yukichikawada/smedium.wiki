@@ -60,13 +60,10 @@
       * ```ActivityTabs``` - profile, recent, likes, comments
 
 
-image url of wireframes in case slow propagation
-https://drive.google.com/open?id=0B7s9nQ3IxumlbkJSemM2eFNST1hUYVUyMUt2T25Jd1QxOHAw
-https://drive.google.com/open?id=0B7s9nQ3IxumlUFlfczlwY2t6dTg3WDAzUVBBT0ZmeThCWDg4
-https://drive.google.com/open?id=0B7s9nQ3IxumlbHBGamF2WDNvWElvTG9kaVB5cFpBdzRaSzVN
-![alt text](https://i.pinimg.com/originals/e1/86/5c/e1865c3bc6a5e27ae137ad574ed79d68.jpg "home")
-![alt text](https://drive.google.com/open?id=0B7s9nQ3IxumlUFlfczlwY2t6dTg3WDAzUVBBT0ZmeThCWDg4 "story")
-![alt text](https://drive.google.com/open?id=0B7s9nQ3IxumlbHBGamF2WDNvWElvTG9kaVB5cFpBdzRaSzVN "profile")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg "home")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg "story")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg "newStory")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg "profile")
 ## BONUS
 ### Categories
 ---
