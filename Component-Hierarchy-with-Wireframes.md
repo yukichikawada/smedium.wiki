@@ -91,10 +91,10 @@ Component List:
 * LoginForm
 * StoryCardsContainer
 * StoryCardItem - left/right, large, medium, small
-* StreamsContainer - mainIndex, featuredIndex, popularIdex
+* FeedContainer - mainIndex, featuredIndex, popularIdex: all a storyIndex simply dif filter
 * AuthorPreview - large, medium, small
 * BONUS: RelatedStoriesContainer
-* CommentsContainer
+* CommentsContainer - commentsIndex
 * CommentForm
 * CommentItem
 * StoryFormContainer
