@@ -10,7 +10,7 @@
 | image_url | string  |                                                      |
 
 
-*author_id: user_id
+* author_id: user_id
 ````ruby
 belongs_to :author
 has_many :likes, :comments, dependent: :destroy
