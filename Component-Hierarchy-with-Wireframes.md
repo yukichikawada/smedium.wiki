@@ -61,13 +61,13 @@
 
 
 Home
-![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg =250x "home")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg =250x)
 Story
-![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg "story")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg "story" =250x250)
 NewStory
-![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg "newStory")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg "newStory" =300x400)
 User
-![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg "profile")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg =200x300)
 ## BONUS
 ### Categories
 ---
