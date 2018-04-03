@@ -98,6 +98,3 @@ id, category, story_id
 
 ### Bookmarks
 id, user_id, story_id
-
-### Comments
-id, upvote_count
