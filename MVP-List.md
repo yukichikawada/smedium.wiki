@@ -4,6 +4,7 @@
 Smedium is a blogging site where visitors can create or read stories written from fresh and unique perspectives on topics that matter. Engage with members after registering by following or liking their stories and comments.
 
 9.5 day project: 2 days of slack
+
 ---
 ### 1. User Auth (2 days)
 ### 2. Stories (2 day)
