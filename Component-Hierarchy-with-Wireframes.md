@@ -60,9 +60,13 @@
       * ```ActivityTabs``` - profile, recent, likes, comments
 
 
+Home
 ![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg "home")
+Story
 ![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg "story")
+NewStory
 ![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg "newStory")
+User
 ![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg "profile")
 ## BONUS
 ### Categories
