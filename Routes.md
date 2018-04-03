@@ -2,8 +2,8 @@
 * ```/home``` - thematic lists of filtered stories
 * ```/:username``` - profile page
 * ```/newStory```
-* ```/username/:storySlug``` - story page
-* ```/username/:storySlug/edit```
+* ```/username/:storyId``` - story page
+* ```/username/:storyId/edit```
 * ```/:username/followers``` - list of followers for user
 * ```/:username/following``` - list of follows for user
 * BONUS ```/topic/:category``` - sorted stories
@@ -27,7 +27,7 @@
 ### comments
 * ```GET /api/stories/:id/comments``` - get comments of story
 * ```POST /api/stories/:id/comments``` - create comment on story
-* ```DELETE /api/stories/:id/comments/:id``` - delete comment on story
+* ```DELETE /api/comments/:id``` - delete comment on story
 
 ### followers
 * ```GET /api/following/:followererId``` - get follows of userId
