@@ -61,7 +61,7 @@
 
 
 Home
-![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg "home")
+![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg =250x "home")
 Story
 ![alt text](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg "story")
 NewStory
