@@ -10,7 +10,7 @@
 | image_url | string  |                                                      |
 
 
-* author_id: user_id
+* author_id: User.id
 ````ruby
 belongs_to :author
 has_many :likes, :comments, dependent: :destroy
@@ -24,6 +24,9 @@ has_many :likes, :comments, dependent: :destroy
 | body      | text    | not null                                             |
 | author_id | integer | not null, foreign key (references users), indexed    |
 | story_id  | integer | not null, foreign key (references users), indexed    |
+
+* author_id: User
+* story_id: Story
 ````ruby
 belongs_to :author, :story
 ````
@@ -50,6 +53,9 @@ has_many :stories, :comments, :follows, :likes, dependent: :destroy
 | id          | integer | not null, primary key                            |
 | follower_id | integer | not null, foreign key (references users), indexed|
 | followee_id | integer | not null, foreign key (references users), indexed|
+
+* follower_id: User
+* followee_id: User
 ````ruby
 belongs_to :follower, :followee
 ````
@@ -59,9 +65,12 @@ belongs_to :follower, :followee
 
 | Likes        | Data Type           | Details  |
 | --------- |:-------------:| -----:|
-| id       | integer | not null, primary key                              |
+| id       | integer | not null, primary key                            |
 | user_id  | integer | not null, foreign key (references users), indexed|
 | story_id | integer | not null, foreign key (references users), indexed|
+
+* user_id: User
+* story_id: Story
 ````ruby
 belongs_to :user, :story
 ````
