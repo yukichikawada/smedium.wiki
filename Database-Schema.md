@@ -3,11 +3,12 @@
 
 | Stories        | Data Type           | Details  |
 | --------- |:-------------:| -----:|
-| id        | integer | not null, primary key                                |
-| title     | string  | not null                                             |
-| body      | text    | not null                                             |
-| author_id | integer | not null, foreign key (references users), indexed    |
-| image_url | string  |                                                      |
+| id          | integer | not null, primary key                                |
+| title       | string  | not null                                             |
+| body        | text    | not null                                             |
+| author_id   | integer | not null, foreign key (references users), indexed    |
+| image_url   | string  |                                                      |
+| likes_count | integer | not null                                             |
 
 
 * author_id: User
@@ -20,10 +21,11 @@ has_many :likes, :comments, dependent: :destroy
 
 | Comments        | Data Type           | Details  |
 | --------- |:-------------:| -----:|
-| id        | integer | not null, primary key                                |
-| body      | text    | not null                                             |
-| author_id | integer | not null, foreign key (references users), indexed    |
-| story_id  | integer | not null, foreign key (references users), indexed    |
+| id          | integer | not null, primary key                             |
+| body        | text    | not null                                          |
+| author_id   | integer | not null, foreign key (references users), indexed |
+| story_id    | integer | not null, foreign key (references users), indexed |
+| likes_count | integer | not null                                          |
 
 * author_id: User
 * story_id: Story
@@ -61,7 +63,7 @@ belongs_to :follower, :followee
 ````
 
 
-### Likes
+### StoryLikes
 
 | Likes        | Data Type           | Details  |
 | --------- |:-------------:| -----:|
@@ -73,6 +75,21 @@ belongs_to :follower, :followee
 * story_id: Story
 ````ruby
 belongs_to :user, :story
+````
+
+
+### CommentLikes
+
+| Likes      | Data Type     | Details |
+| ---------- |:-------------:| -------:|
+| id         | integer | not null, primary key                             |
+| user_id    | integer | not null, foreign key (references users), indexed |
+| comment_id | integer | not null                                          |
+
+* user_id: User
+* comment_id: Comment
+````ruby
+belongs_to :user, :comment
 ````
 
 # BONUS
