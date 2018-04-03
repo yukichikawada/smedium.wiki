@@ -1,7 +1,7 @@
 # Frontend Routes
 * ```/home```
 * ```/:username``` - profile page
-* ```/new-story```
+* ```/newStory```
 * ```/username/:storySlug``` - story page
 * ```/username/:storySlug/edit```
 * ```/:username/followers``` - list of followers for user
