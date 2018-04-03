@@ -1,32 +1,37 @@
 ````javascript
 {
   entities: {
-    feed: {
+    stories: {
+      12: {
+        id: 12,
+        title: "NB",
+        body: "Touching, raw, heartwarming.",
+        authorId: 2,
+        authorName: "CS",
+        authorImage: "https://i.pinimg.com/originals/e1/86/5c/e1865c3bc6a5e27ae137ad574ed79d68.jpg",
+        storyImage: "",
+        publishDate: 2018/03/31,
+        readTime: 34 minutes,
+        comments: [2],
+        likesCount: 2016,
+        liked: true
+      },
       1: {
         id: 1,
         title: "Miller's Tale",
+        body: "Hilarious classic",
         authorId: 1,
         authorName: "Geoffrey Chaucer",
-        imageUrl: "",
+        authorImage: "",
+        storImage: "",
         publishDate: 2018/03/31,
         readTime: 14 minutes,
+        comments: [7],
         likesCount: 1476,
         liked: true
       }
     },
-    story: {
-      id: 12,
-      title: "NB",
-      body: "Touching, raw, heartwarming.",
-      authorId: 2,
-      authorName: "CS",
-      authorImage: "https://i.pinimg.com/originals/e1/86/5c/e1865c3bc6a5e27ae137ad574ed79d68.jpg",
-      storyImage: "",
-      comments: [2],
-      likesCount: 2016,
-      liked: true
-    },
-    user: {
+    users: {
       2: {
         id: 2,
         username: "Yves Smith",
