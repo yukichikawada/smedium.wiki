@@ -8,6 +8,8 @@
 | body      | text    | not null                                             |
 | author_id | integer | not null, foreign key (references users), indexed    |
 | image_url | string  |                                                      |
+
+
 ..*author_id: user_id
 ````ruby
 belongs_to :author
