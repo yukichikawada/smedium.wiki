@@ -1,7 +1,7 @@
 # Smedium - a Medium clone!
 
 
-Smedium is a blogging site where visitors can create or read stories written from fresh and unique perspectives on topics that matter.
+Smedium is a blogging site where visitors can create or read stories written from fresh and unique perspectives on topics that matter. Engage with members after registering by following or liking their stories and comments.
 
 
 ---
