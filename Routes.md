@@ -39,6 +39,9 @@
 * ```POST /api/likes``` - create like
 * ```DELETE /api/likes``` - delete like
 
+# HTML
+* ```GET /``` - StaticPagesController#root
+
 ### BONUS
 ### categories
 GET, POST, DELETE
