@@ -59,7 +59,10 @@
     * ```ActivityContainer```
       * ```ActivityTabs``` - profile, recent, likes, comments
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+![test image size](/img/post-bg-2015.jpg){:class="img-responsive"}
+![test image size](/img/post-bg-2015.jpg){:height="50%" width="50%"}
+![test image size](/img/post-bg-2015.jpg){:height="700px" width="400px"}
+
 Home
 ![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg | width=100)
 Story
