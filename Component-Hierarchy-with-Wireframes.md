@@ -59,9 +59,9 @@
     * ```ActivityContainer```
       * ```ActivityTabs``` - profile, recent, likes, comments
 
-![test image size](/img/post-bg-2015.jpg){:class="img-responsive"}
-![test image size](/img/post-bg-2015.jpg){:height="50%" width="50%"}
-![test image size](/img/post-bg-2015.jpg){:height="700px" width="400px"}
+![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg){:class="img-responsive"}
+![](/img/post-bg-2015.jpg){:height="50%" width="50%"}
+![](/img/post-bg-2015.jpg){:height="700px" width="400px"}
 
 Home
 ![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg | width=100)
