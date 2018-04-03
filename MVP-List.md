@@ -7,14 +7,29 @@ Smedium is a blogging site where visitors can create or read stories written fro
 ---
 ### 1. User Auth
 ### 2. Stories
-CRUD
+
+⋅⋅* Create - limited to registered Users.
+⋅⋅* Read
+⋅⋅* Update - limited to registered Users.
+⋅⋅* Destroy - limited to registered Users.
 ### 3. Comments (on stories)
-CRUD - ```update``` relates to only incrementing likesCount, not editing comments
+
+⋅⋅* Create - limited to registered Users.
+⋅⋅* Read
+⋅⋅* Update - limited to registered Users, relates to only incrementing likesCount, not editing comments.
+⋅⋅* Destroy - limited to registered Users.
 ### 4. Follows and Feed
-CRD 
+
+⋅⋅* Create - Follows: limited to registered Users
+⋅⋅* Read
+⋅⋅* Destroy - Follows: limited to registered Users with an association.
 ### 5. Likes on Stories and Comments
-CRD
+
+⋅⋅* Create - limited to registered Users.
+⋅⋅* Read
+⋅⋅* Destroy - limited to registered Users.
 ### 6. Heroku
+
 Hosted at:
 ### 7. Production README
 
