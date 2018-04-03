@@ -13,8 +13,6 @@
         readTime: 14 minutes,
         likesCount: 1476,
         liked: true
-        /*comments: [1, 2, 3],*/
-        /*likes: [4, 5, 66]*/
       }
     },
     story: {
