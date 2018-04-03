@@ -10,6 +10,7 @@
 ### Navbar
 ---
 * ```Navbar```
+  * State: ```session```
   * Components:
     * ```SessionContainer``` + ```SessionButtons```
     * ```LoginModal```
@@ -18,7 +19,7 @@
 ---
 * ```HomeContainer```
   * Route: ```/#/home```
-  * State: ```stories```
+  * State: ```feed```
   * Components:
     * ```MainStreamIndex```
     * ```SignUpAboutAd```
@@ -43,8 +44,9 @@
 ### New Story
 ---
 * ```StoryFormContainer```
-  * Route: ```/#/new-story```
-  * State: ```user```
+  * Route: ```/#/newStory```
+  * Route: ```/#/:storyId/edit```
+  * State: ```story```
   * Component:
     * ```StoryForm```
 ### User
@@ -75,11 +77,13 @@ https://drive.google.com/open?id=0B7s9nQ3IxumlbHBGamF2WDNvWElvTG9kaVB5cFpBdzRaSz
     * ```CategoryFollow```
     * ```StoryCardContainer```
       * ```StoryCardItems``` left/right orientation + small/medium sized cards
-# Component List
+
+
+Component List:
 * Root
 * App
 * Navbar
-* Main
+* Home
 * Footer
 * Button - login, signup, follow, like
 * SessionContainer
