@@ -1,5 +1,5 @@
 # Frontend Routes
-* ```/home```
+* ```/home``` - thematic lists of filtered stories
 * ```/:username``` - profile page
 * ```/newStory```
 * ```/username/:storySlug``` - story page
