@@ -59,18 +59,14 @@
     * ```ActivityContainer```
       * ```ActivityTabs``` - profile, recent, likes, comments
 
-![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg){:class="img-responsive"}
-![](/img/post-bg-2015.jpg){:height="50%" width="50%"}
-![](/img/post-bg-2015.jpg){:height="700px" width="400px"}
-
 Home
-![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg | width=100)
+![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg)
 Story
-![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg | width=100)
+![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/story.jpg)
 NewStory
-![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg | width=100)
+![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/newStory.jpg)
 User
-![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg | width=100)
+![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/user.jpg)
 ## BONUS
 ### Categories
 ---
