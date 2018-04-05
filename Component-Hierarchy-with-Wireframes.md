@@ -5,7 +5,7 @@
   * ```Index```
     * ```Modal```
     * ```NavbarContainer```
-    * ```HomeContainer``` /* - home, story, new-story, user, BONUS: category */
+    * ```HomeContainer```
 
 ### NavbarContainer
 ---
