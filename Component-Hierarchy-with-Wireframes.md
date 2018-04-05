@@ -2,62 +2,73 @@
 ## Functional Component Hierarchy
 ---
 * ```Root```
-  * ```App```
-    * ```Navbar```
-    * ```Main``` - home, story, new-story, user, BONUS: category
-    * ```Footer```
+  * ```Index```
+    * ```Modal```
+    * ```NavbarContainer```
+    * ```HomeContainer``` /* - home, story, new-story, user, BONUS: category */
 
-### Navbar
+### NavbarContainer
 ---
-* ```Navbar```
+* ```NavbarContainer```
   * State: ```session```
   * Components:
-    * ```SessionContainer``` + ```SessionButtons```
-    * ```LoginModal```
+    * ```Navbar```
+      * ```SessionContainer```
+        * ```LoginContainer``` + ```SignupContainer```
+      * ```UserDropdownContainer```
+        * Link to ```UserContainer```
+        * Link to ```StoryFormContainer```
+
 
 ### Home
 ---
 * ```HomeContainer```
   * Route: ```/#/home```
-  * State: ```feed```
+  * State: ```stories```
   * Components:
-    * ```MainStreamIndex```
-    * ```SignUpAboutAd```
-    * ```FeaturedStreamIndex```
-    * ```PopularStreamIndex```
+    * ```StoryIndexContainer```
+      * ```StoryIndex```
+        * ```StoryItem```
     * ```Footer```
 
 ### Story
 ---
 * ```StoryContainer```
-  * Route: ```/#/:username/:storySlug```
-  * State: ```story```
+  * Route: ```/#/:username/:storyId```
+  * State: ```stories```
   * Components:
-    * ```AuthorPreview```
-    * ```StoryBody```
+    * ```AuthorPreviewContainer```
+      * ```AuthorPreview```
+    * ```StoryDetail```
     * BONUS ```CategoryTags```
     * ```LikeContainer``` + ```LikeButton```
-    * repeat ```AuthorPreview```
-    * ```RelatedContainer``` + ```StoryCard```
+    * repeat ```AuthorPreviewContainer```
+    * ```RelatedContainer``` + ```StoryItemCard```
     * ```CommentsContainer```
-      * ```CommentForm``` + ```CommentItem```
+      * ```CommentForm```
+      * ```CommentIndex```
+        * ```CommentItem```
+
 ### New Story
 ---
 * ```StoryFormContainer```
   * Route: ```/#/newStory```
   * Route: ```/#/:storyId/edit```
-  * State: ```story```
+  * State: ```stories```
   * Component:
     * ```StoryForm```
+
 ### User
 ---
 * ```UserContainer```
   * Route: ```/#/:username```
-  * State: ```user```
+  * State: ```users```
   * Components:
-    * ```ProfileCard```
+    * ```ProfileDetails```
     * ```ActivityContainer```
       * ```ActivityTabs``` - profile, recent, likes, comments
+        * ```ActivityIndex```
+          * ```ActivityItem```
 
 Home
 ![](https://github.com/yukichikawada/smedium/blob/master/vendor/wireframes/home.jpg)
@@ -77,26 +88,3 @@ User
     * ```CategoryFollow```
     * ```StoryCardContainer```
       * ```StoryCardItems``` left/right orientation + small/medium sized cards
-
-
-Component List:
-* Root
-* App
-* Navbar
-* Home
-* Footer
-* Button - login, signup, follow, like
-* SessionContainer
-* LoginModal (signup)
-* LoginForm
-* StoryCardsContainer
-* StoryCardItem - left/right, large, medium, small
-* FeedContainer - mainIndex, featuredIndex, popularIdex: all a storyIndex simply dif filter
-* AuthorPreview - large, medium, small
-* BONUS: RelatedStoriesContainer
-* CommentsContainer - commentsIndex
-* CommentForm
-* CommentItem
-* StoryFormContainer
-* StoryForm
-* SignupAboutAd (on home page)
