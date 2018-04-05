@@ -2,7 +2,7 @@ Welcome to the smedium wiki!
 
 # Smedium Proposal
 
-[Smedium Heroku]() (link doesn't work yet)
+[Smedium Heroku](https://yk-smedium.herokuapp.com/#)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
