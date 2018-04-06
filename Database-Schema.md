@@ -8,6 +8,7 @@
 | body        | text    | not null                                             |
 | author_id   | integer | not null, foreign key (references users), indexed    |
 | image_url   | string  |                                                      |
+| comments_count | integer | not null                                             |
 | likes_count | integer | not null                                             |
 
 
