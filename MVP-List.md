@@ -10,9 +10,7 @@ Smedium is a blogging site where visitors can create or read stories written fro
 ### 2. Stories (2 day)
 
 * Create - limited to registered Users.
-* Read
-* Update - limited to registered Users.
-* Destroy - limited to registered Users.
+* Read.
 ### 3. Comments (on stories)(1 day)
 
 * Create - limited to registered Users.
